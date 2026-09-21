@@ -46,6 +46,7 @@ or download a GGUF/safetensors build.
 | **SenseNova-U1.5** | image/edit |
 | **LLaDA** | t2i or i2i (optional) |
 | **YuE2** | audio generation, with lyrics |
+| **Qwen Image 2.1** | t2i or i2i (optional) |
 
 Derivatives built on these backbones — Turbo, LCM, Lightning, Hyper,
 NitroFusion, distilled and Schnell variants — load as their base family. What
@@ -80,6 +81,7 @@ its conditioner from the detected family:
 | ACE-Step | built-in lyric tokenizer | `--lyrics`, `--audio-duration` |
 | LLaDA | support pig-clip + adapter | + `--llm_vision` for edit|
 | YuE2 | built-in lyric tokenizer | `--lyrics`, `--audio-duration` |
+| Qwen-Image 2.1 | support pig-clip + adapter | + `--llm_vision` for edit|
 
 A **VAE** (`--vae`) is needed whenever it is not inside the main file — which
 is most of the time for standalone `--diffusion-model` weights. Chroma
